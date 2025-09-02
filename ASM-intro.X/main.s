@@ -28,11 +28,6 @@ main:
     movlw 00h	; Load working register with 00h
     
     movlw 3Ah	; Load working register with 3A
-    
-    movlw 2Ch	; Load working register with 3A
-    
-    movlw 0A4h	; Load working register with 3A
-    
      
     goto main
     
